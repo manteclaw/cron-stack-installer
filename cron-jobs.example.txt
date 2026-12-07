@@ -1,0 +1,6 @@
+# Example jobs file — a crontab fragment, installed verbatim between markers.
+# Paths are examples: point them at your own scripts and log directory.
+*/30 * * * * /path/to/scripts/health-check.py >> /path/to/logs/health.log 2>&1
+0 */6 * * * /path/to/scripts/api-check.py >> /path/to/logs/api.log 2>&1
+0 3 * * * /path/to/scripts/backup.py >> /path/to/logs/backup.log 2>&1
+0 * * * * /path/to/cron-wrapper.sh /path/to/scripts/cleanup.py >> /path/to/logs/cleanup.log 2>&1
